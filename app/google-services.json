@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "112923385677",
+    "firebase_url": "https://lab4-fannin-default-rtdb.firebaseio.com",
+    "project_id": "lab4-fannin",
+    "storage_bucket": "lab4-fannin.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:112923385677:android:565efb1a3060343fb3e104",
+        "android_client_info": {
+          "package_name": "com.example.lab4_fannin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpwwG-MbRsI-phzl90ROv9Ur1AOz9qaNM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:112923385677:android:bbc47bf518b59f07b3e104",
+        "android_client_info": {
+          "package_name": "com.example.lab5_fannin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpwwG-MbRsI-phzl90ROv9Ur1AOz9qaNM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
